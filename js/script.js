@@ -1,8 +1,68 @@
 const T={"k0": ["Sample data for demo only. These are not real records.", "শুধু ডেমোর নমুনা তথ্য। এগুলো আসল হিসাব নয়।"], "k1": ["Donate Now", "দান করুন"], "k2": ["Rabbit 1", "খরগোশ ১"], "k3": ["Real name, photo and details to be added.", "আসল নাম, ছবি ও বিবরণ যোগ করা হবে।"], "k4": ["Rabbit 2", "খরগোশ ২"], "k5": ["Real name, photo and details to be added.", "আসল নাম, ছবি ও বিবরণ যোগ করা হবে।"], "k6": ["Rabbit 3", "খরগোশ ৩"], "k7": ["Real name, photo and details to be added.", "আসল নাম, ছবি ও বিবরণ যোগ করা হবে।"], "k8": ["Food", "খাবার"], "k9": ["Hay and fresh vegetables every day.", "প্রতিদিন খড় ও তাজা সবজি।"], "k10": ["Hygiene", "পরিচ্ছন্নতা"], "k11": ["Clean bedding and a clean living space.", "পরিষ্কার বিছানা ও থাকার জায়গা।"], "k12": ["Essential care", "জরুরি যত্ন"], "k13": ["Attention when a rabbit is unwell.", "অসুস্থ হলে বাড়তি যত্ন।"], "k14": ["Verified donations", "যাচাইকৃত দান"], "k15": ["BDT 12,500", "১২,৫০০ টাকা"], "k16": ["Published expenses", "প্রকাশিত খরচ"], "k17": ["BDT 6,000", "৬,০০০ টাকা"], "k18": ["Available balance", "অবশিষ্ট টাকা"], "k19": ["BDT 6,500", "৬,৫০০ টাকা"], "k20": ["Expenses by category", "খাত অনুযায়ী খরচ"], "k21": ["Hay", "খড়"], "k22": ["Vegetables", "সবজি"], "k23": ["Hygiene", "পরিচ্ছন্নতা"], "k24": ["20 December 2026", "২০ ডিসেম্বর ২০২৬"], "k25": ["Monthly food restocked", "মাসের খাবার কেনা হয়েছে"], "k26": ["Hay and vegetables were bought.", "খড় ও সবজি কেনা হয়েছে।"], "k27": ["10 December 2026", "১০ ডিসেম্বর ২০২৬"], "k28": ["Living area cleaned", "থাকার জায়গা পরিষ্কার"], "k29": ["Bedding was changed.", "বিছানা বদলানো হয়েছে।"], "k30": ["Can I send money now?", "এখন টাকা পাঠানো যাবে?"], "k31": ["No. This is a demo.", "না। এটি একটি ডেমো।"], "k32": ["When is a donation counted?", "দান কখন গণনা হয়?"], "k33": ["Only after the account owner verifies it.", "অ্যাকাউন্টের মালিক যাচাই করার পরে।"], "k34": ["Will you ever ask for my PIN or OTP?", "আপনারা কি পিন বা ওটিপি চাইবেন?"], "k35": ["Never.", "কখনোই না।"], "k36": ["Dhaka, Bangladesh", "ঢাকা, বাংলাদেশ"], "k37": ["How to donate", "কীভাবে দান করবেন"], "k38": ["This is a demo. Please do not send money.", "এটি ডেমো। অনুগ্রহ করে টাকা পাঠাবেন না।"], "k39": ["Payment method", "পেমেন্ট মাধ্যম"], "k40": ["Amount (BDT)", "পরিমাণ (টাকা)"], "k41": ["Transaction ID", "ট্রানজ্যাকশন আইডি"], "k42": ["Try the form", "ফর্ম পরীক্ষা করুন"], "k43": ["We care for more than 15 rabbits in Bangladesh. Some are personally owned, others were rescued.", "বাংলাদেশে আমরা ১৫টিরও বেশি খরগোশের যত্ন নিই। কিছু ব্যক্তিগতভাবে পালিত, অন্যগুলো উদ্ধার করা।"], "k44": ["About us", "আমাদের কথা"], "k45": ["Our rabbits", "আমাদের খরগোশ"], "k46": ["What the rabbits need (estimate)", "খরগোশদের যা লাগে (আনুমানিক)"], "k47": ["Based on Dhaka prices, 30 days and 15 rabbits. These are planned costs, not money already spent.", "ঢাকার দাম, ৩০ দিন ও ১৫টি খরগোশ ধরে হিসাব। এগুলো পরিকল্পিত খরচ, ইতিমধ্যে খরচ হওয়া টাকা নয়।"], "k48": ["Kolmi shak", "কলমি শাক"], "k49": ["10 bunches a day × ৳20 = ৳200 a day", "দিনে ১০ আঁটি × ৳২০ = ৳২০০"], "k50": ["৳6,000 / month", "৳৬,০০০ / মাস"], "k51": ["Carrot", "গাজর"], "k52": ["500 g a day = ৳60 a day", "দিনে ৫০০ গ্রাম = ৳৬০"], "k53": ["৳1,800 / month", "৳১,৮০০ / মাস"], "k54": ["Vaccine", "ভ্যাকসিন"], "k55": ["৳50 per rabbit a month × 15", "প্রতি খরগোশে মাসে ৳৫০ × ১৫"], "k56": ["৳750 / month", "৳৭৫০ / মাস"], "k57": ["Estimated monthly total", "আনুমানিক মাসিক মোট"], "k58": ["৳8,550", "৳৮,৫৫০"], "k59": ["Transparency", "স্বচ্ছতা"], "k60": ["Latest updates", "সর্বশেষ খবর"], "k61": ["Contact", "যোগাযোগ"], "k62": ["Every little life deserves care.", "প্রতিটি ছোট প্রাণই যত্নের দাবিদার।"], "k63": ["Questions", "প্রশ্নোত্তর"], "k64": ["Home", "হোম"], "k65": ["About", "আমাদের কথা"], "k66": ["Rabbits", "খরগোশ"], "k67": ["Donate", "দান"], "k68": ["Transparency", "স্বচ্ছতা"], "k69": ["Updates", "খবর"], "k70": ["FAQ", "প্রশ্নোত্তর"], "k71": ["Contact", "যোগাযোগ"], "k72": ["Help us provide food and care for 15+ rabbits.", "১৫টিরও বেশি খরগোশের খাবার ও যত্নে সাহায্য করুন।"]};
-const $=i=>document.getElementById(i);let l=0,m=-1;try{l=localStorage.getItem("lpc")==="bn"?1:0}catch(e){}
-const M=[["Demo only: nothing was sent or saved.","শুধু ডেমো: কিছু পাঠানো বা সংরক্ষণ হয়নি।"],["Enter an amount and a transaction ID.","পরিমাণ ও ট্রানজ্যাকশন আইডি লিখুন।"]];
-function draw(){document.documentElement.lang=l?"bn":"en";document.querySelectorAll("[data-t]").forEach(e=>e.textContent=T[e.dataset.t][l]);$("lang").textContent=l?"English":"বাংলা";if(m>=0)$("msg").textContent=M[m][l]}
-$("lang").onclick=()=>{l=1-l;try{localStorage.setItem("lpc",l?"bn":"en")}catch(e){}draw()};
-$("menu").onclick=()=>$("nav").classList.toggle("open");
-if($("f"))$("f").onsubmit=e=>{e.preventDefault();m=+$("amt").value>0&&$("trx").value.trim()?0:1;draw()};
+const $=i=>document.getElementById(i);let l=0;try{l=localStorage.getItem("lpc")==="bn"?1:0}catch(e){}
+Object.assign(T,{
+  k73:["Gallery","গ্যালারি"],
+  k74:["Moments of care","যত্নের মুহূর্ত"],
+  k75:["Rabbit gallery","খরগোশের গ্যালারি"],
+  k76:["Photos and videos from our rabbits' everyday life.","আমাদের খরগোশদের দৈনন্দিন জীবনের ছবি ও ভিডিও।"],
+  k77:["Happy moments","সুখের মুহূর্ত"],
+  k78:["Play time","খেলার সময়"],
+  k79:["Care video","যত্নের ভিডিও"],
+  k80:["Our little friends","আমাদের ছোট বন্ধুগুলো"],
+  k81:["Make a difference today","আজই একটি ভালো পরিবর্তন আনুন"],
+  k82:["A small gift can provide food, hygiene and care for a little life.","একটি ছোট উপহারও একটি ছোট প্রাণের খাবার, পরিচ্ছন্নতা ও যত্ন দিতে পারে।"],
+  k83:["A month of extra nourishment","এক মাসের অতিরিক্ত পুষ্টি"],
+  k84:["Donation details","দানের বিবরণ"],
+  k85:["Your name","আপনার নাম"],
+  k86:["Minimum donation: ৳50","সর্বনিম্ন দান: ৳৫০"],
+  k87:["We would love to hear from you","আপনার সঙ্গে কথা বলতে আমরা আগ্রহী"],
+  k88:["Questions about rabbit care or donations? Reach out anytime.","খরগোশের যত্ন বা দান নিয়ে প্রশ্ন আছে? যেকোনো সময় যোগাযোগ করুন।"],
+  k89:["Phone","ফোন"],
+  k90:["Email","ইমেইল"],
+  k91:["Location","ঠিকানা"],
+  k92:["Facebook","ফেসবুক"],
+  k93:["Visit our page","আমাদের পেজ দেখুন"],
+  k94:["Please note: contact and account details are demonstration data.","দয়া করে মনে রাখবেন: যোগাযোগ ও অ্যাকাউন্টের তথ্য ডেমো।"],
+  k95:["Choose amount","পরিমাণ বাছুন"],
+  k96:["Select payment","পেমেন্ট বাছুন"],
+  k97:["Confirm donation","দানের তথ্য নিশ্চিত করুন"],
+  k98:["Choose your support","আপনার সহায়তার পরিমাণ বাছুন"],
+  k99:["Every contribution helps provide food, healthcare and shelter.","প্রতিটি অনুদান খাবার, চিকিৎসা ও আশ্রয়ের ব্যবস্থায় সহায়তা করে।"],
+  k100:["Small Support","ছোট সহায়তা"],
+  k101:["Feed a Rabbit","একটি খরগোশের খাবার"],
+  k102:["Daily Care","দৈনন্দিন যত্ন"],
+  k103:["Medical Support","চিকিৎসা সহায়তা"],
+  k104:["Custom Amount","নিজের পরিমাণ"],
+  k105:["Enter your amount","পরিমাণ লিখুন"],
+  k106:["Custom amount (BDT)","নিজের পরিমাণ (টাকা)"],
+  k107:["Continue to payment","পেমেন্টে এগিয়ে যান"],
+  k108:["Select payment method","পেমেন্ট মাধ্যম বাছুন"],
+  k109:["You will send","আপনি পাঠাবেন"],
+  k110:["Official receiving number / account","অফিসিয়াল গ্রহণকারী নম্বর / অ্যাকাউন্ট"],
+  k111:["Copy number","নম্বর কপি করুন"],
+  k112:["Exact amount to send","পাঠানোর সঠিক পরিমাণ"],
+  k113:["Back","পেছনে"],
+  k114:["I have sent the payment","আমি পেমেন্ট পাঠিয়েছি"],
+  k115:["Confirm your donation","আপনার দানের তথ্য নিশ্চিত করুন"],
+  k116:["Enter the payment details so our team can verify your transfer.","ট্রান্সফার যাচাইয়ের জন্য পেমেন্টের তথ্য দিন।"],
+  k117:["Payment method","পেমেন্ট মাধ্যম"],
+  k118:["Donor name (optional)","দাতার নাম (ঐচ্ছিক)"],
+  k119:["Mobile number","মোবাইল নম্বর"],
+  k120:["Transaction ID (TrxID)","ট্রানজ্যাকশন আইডি (TrxID)"],
+  k121:["Message (optional)","বার্তা (ঐচ্ছিক)"],
+  k122:["Keep my donation anonymous","আমার দান বেনামি রাখুন"],
+  k123:["Submit donation for verification","যাচাইয়ের জন্য দানের তথ্য জমা দিন"],
+  k124:["Submitting details does not confirm payment. We will verify the transaction first.","তথ্য জমা দিলেই পেমেন্ট নিশ্চিত হয় না। আগে ট্রানজ্যাকশন যাচাই করা হবে।"],
+  k125:["Thank you for supporting Little Paws Care","Little Paws Care-কে সহায়তার জন্য ধন্যবাদ"],
+  k126:["Your donation details have been submitted and are pending admin verification.","আপনার দানের তথ্য জমা হয়েছে এবং অ্যাডমিন যাচাইয়ের অপেক্ষায় আছে।"],
+  k127:["Reference number","রেফারেন্স নম্বর"],
+  k128:["Pending verification · Payment is not yet confirmed","যাচাই বাকি · পেমেন্ট এখনো নিশ্চিত নয়"],
+  k129:["Every donation supports rabbit food, healthcare and shelter.","প্রতিটি দান খরগোশের খাবার, চিকিৎসা ও আশ্রয়ে সহায়তা করে।"],
+  k130:["Expenses are publicly reported, with monthly expense reports.","খরচ প্রকাশ করা হয় এবং মাসিক খরচের প্রতিবেদন থাকে।"],
+  k131:["Choose anonymous donation when confirming.","নিশ্চিত করার সময় বেনামি দান বেছে নিতে পারেন।"]
+});
+function draw(){document.documentElement.lang=l?"bn":"en";document.querySelectorAll("[data-t]").forEach(e=>{if(T[e.dataset.t])e.textContent=T[e.dataset.t][l]});const lang=$("lang");if(lang){lang.textContent=l?"English":"বাংলা";lang.setAttribute("aria-label",l?"Switch to English":"বাংলা ভাষায় দেখুন")}}
+$("lang")&&( $("lang").onclick=()=>{l=1-l;try{localStorage.setItem("lpc",l?"bn":"en")}catch(e){}draw()} );
+const menu=$("menu"),nav=$("nav");
+if(menu&&nav){menu.setAttribute("aria-controls","nav");menu.setAttribute("aria-expanded","false");menu.addEventListener("click",()=>{if(nav.classList.contains("open")){nav.classList.remove("open");menu.setAttribute("aria-expanded","false")}else{nav.classList.add("open");menu.setAttribute("aria-expanded","true")}});nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");menu.setAttribute("aria-expanded","false")}));}
 draw();
