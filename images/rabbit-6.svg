@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360">
+  <rect width="400" height="360" fill="#E8E7F1"/>
+  <path d="M0 286q95-44 194-4t206-8v86H0z" fill="#D5E4C7"/>
+  <ellipse cx="200" cy="314" rx="120" ry="14" fill="#000" opacity=".08"/>
+  <g fill="#8C786B">
+    <ellipse cx="162" cy="104" rx="25" ry="72" transform="rotate(-17 162 104)"/>
+    <ellipse cx="240" cy="106" rx="25" ry="70" transform="rotate(16 240 106)"/>
+    <ellipse cx="201" cy="255" rx="97" ry="63"/>
+    <circle cx="201" cy="176" r="70"/>
+  </g>
+  <g fill="#D6A9A0">
+    <ellipse cx="162" cy="104" rx="11" ry="49" transform="rotate(-17 162 104)"/>
+    <ellipse cx="240" cy="106" rx="11" ry="47" transform="rotate(16 240 106)"/>
+    <path d="M192 191h18l-9 11z"/>
+  </g>
+  <path d="M151 147q18-18 33-4t-5 28q-22 2-28-24m67-4q18-18 33-4t-5 28q-22 2-28-24" fill="#B5A69B"/>
+  <circle cx="177" cy="171" r="7" fill="#292D2A"/>
+  <circle cx="228" cy="171" r="7" fill="#292D2A"/>
+  <path d="M190 205q11 8 21 0" fill="none" stroke="#5C4B43" stroke-width="4" stroke-linecap="round"/>
+  <path d="M55 293q13-25 25 0m242 0q13-25 25 0" fill="none" stroke="#78936C" stroke-width="5" stroke-linecap="round"/>
+  <text x="200" y="346" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#292D2A">Illustration, not a real photo</text>
+</svg>

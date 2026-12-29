@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <rect width="640" height="360" fill="#E7EFE4"/>
+  <circle cx="548" cy="68" r="34" fill="#F5CB70"/>
+  <path d="M0 235Q128 166 267 230T640 205V360H0Z" fill="#D3E2CA"/>
+  <path d="M0 300Q145 256 304 300T640 275V360H0Z" fill="#C5D9B9"/>
+  <ellipse cx="288" cy="306" rx="118" ry="15" fill="#000" opacity=".1"/>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -14;0 0" dur="1.3s" repeatCount="indefinite"/>
+    <ellipse cx="284" cy="268" rx="92" ry="55" fill="#B88D6F"/>
+    <ellipse cx="244" cy="277" rx="23" ry="17" fill="#F7F2E9"/>
+    <g transform="rotate(-7 320 158)">
+      <ellipse cx="298" cy="105" rx="17" ry="62" transform="rotate(-14 298 105)" fill="#C39879"/>
+      <ellipse cx="350" cy="104" rx="17" ry="65" transform="rotate(10 350 104)" fill="#C39879"/>
+      <ellipse cx="298" cy="105" rx="7" ry="43" transform="rotate(-14 298 105)" fill="#E5B3A5"/>
+      <ellipse cx="350" cy="104" rx="7" ry="46" transform="rotate(10 350 104)" fill="#E5B3A5"/>
+    </g>
+    <circle cx="326" cy="174" r="61" fill="#C39879"/>
+    <circle cx="304" cy="170" r="5" fill="#292D2A"/>
+    <circle cx="346" cy="170" r="5" fill="#292D2A"/>
+    <path d="M319 184h14l-7 9Z" fill="#D98F91"/>
+    <path d="M326 193q-7 9-14 3m14-3q7 9 14 3" fill="none" stroke="#704F43" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(475 277) rotate(-12)">
+    <path d="M-20 0H20L0 67Z" fill="#E98951"/>
+    <path d="M0 0-13-25M0 0 3-30M0 0 18-21" fill="none" stroke="#56804D" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <path d="M80 306q18-36 32 0m368 4q16-31 31 0" fill="none" stroke="#78936C" stroke-width="5" stroke-linecap="round"/>
+  <rect x="18" y="16" width="206" height="48" rx="14" fill="#fff" opacity=".85"/>
+  <text x="34" y="37" font-family="sans-serif" font-weight="700" font-size="15" fill="#426B4A">LITTLE PAWS CARE</text>
+  <text x="34" y="54" font-family="sans-serif" font-size="12" fill="#292D2A">Original animated artwork</text>
+</svg>
